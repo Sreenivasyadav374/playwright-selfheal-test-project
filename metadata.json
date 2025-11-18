@@ -1,0 +1,5 @@
+
+{
+  "name": "Playwright Test Project Generator",
+  "description": "Generates a complete and functional TypeScript-based Playwright test project with a sample test suite following the Page Object Model."
+}
